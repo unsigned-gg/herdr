@@ -1,5 +1,4 @@
 # blackwall: AI-containment custody config
-# Estate SOP: ~/.agents/sops/blackwall-orchestration.md
 
 [defaults]
 provider = "claude"
