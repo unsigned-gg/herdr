@@ -8,8 +8,6 @@
 #
 # Scope: the two Linux musl targets the estate consumes. macOS targets can be
 # lifted from upstream release.yml if a consumer appears.
-#
-# SOP: ~/.agents/sops/herdr-fork-and-distribution.md (estate brief indexed).
 
 name: Release (unsigned)
 

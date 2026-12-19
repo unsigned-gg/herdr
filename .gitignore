@@ -32,3 +32,9 @@ __pycache__/
 
 # Lane persona (lane-persona, ephemeral)
 .agents/persona.md
+
+# Agent files are local to each machine, never tracked.
+.claude/
+.omp/
+.rtk/
+.saga/
